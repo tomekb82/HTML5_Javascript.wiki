@@ -27,10 +27,10 @@ serwer http: www.wampserver.com
 
 - nowe metody natywne
 
-    element.classList.add()
-    element.classList.remove()
-    element.classList.toggle()
-    element.classList.contains()
+        element.classList.add()
+        element.classList.remove()
+        element.classList.toggle()
+        element.classList.contains()
 
 
 
