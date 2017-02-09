@@ -9,21 +9,21 @@ serwer http: www.wampserver.com
 
 - stare metody
 
-    document.getElementById()
-    document.getElementByName()
-    document.getElementByTagName()
-    document.getElementByClassName()
+        document.getElementById()
+        document.getElementByName()
+        document.getElementByTagName()
+        document.getElementByClassName()
 
 - nowe metody
 
-    document.querySelector() - zwraca tylko jeden element
-    document.querySelectorAll() - pobiera wszystkie elementy
+        document.querySelector() - zwraca tylko jeden element
+        document.querySelectorAll() - pobiera wszystkie elementy
     
 ## pobieranie informacji o klasach
 
 - stare metody
 
-    element.className    
+        element.className    
 
 - nowe metody natywne
 
