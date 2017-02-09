@@ -7,6 +7,7 @@ serwer http: www.wampserver.com
 
 ### selektory
 
+- stare metody
 
     document.getElementById()
     document.getElementByName()
@@ -18,7 +19,22 @@ serwer http: www.wampserver.com
     document.querySelector() - zwraca tylko jeden element
     document.querySelectorAll() - pobiera wszystkie elementy
     
-    
+## pobieranie informacji o klasach
+
+- stare metody
+
+    element.className    
+
+- nowe metody natywne
+
+    element.classList.add()
+    element.classList.remove()
+    element.classList.toggle()
+    element.classList.contains()
+
+
+
+
 
 
 
