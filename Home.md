@@ -19,7 +19,7 @@ serwer http: www.wampserver.com
         document.querySelector() - zwraca tylko jeden element
         document.querySelectorAll() - pobiera wszystkie elementy
     
-## pobieranie informacji o klasach
+### pobieranie informacji o klasach
 
 - stare metody
 
@@ -33,7 +33,14 @@ serwer http: www.wampserver.com
         element.classList.contains()
 
 
+### dataset
 
+przypisywanie atrybutów
+
+        <div data-nazwa="23">
+
+        element.dataset.nazwa //odczyt
+        element.dataset.nazwa = "wartosc"  // zapis
 
 
 
