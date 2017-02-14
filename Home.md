@@ -89,11 +89,13 @@ przypisywanie atrybutów
 #### walidacja formularzy
 
 - input
+
         required
         pattern="[0-9]{2}-[0-9]{3}"
         formnovalidate
 
 - form
+
         novalidate
 
 - metody Validation API
