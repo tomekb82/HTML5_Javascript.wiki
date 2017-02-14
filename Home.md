@@ -86,6 +86,41 @@ przypisywanie atrybutów
         <datalist>
 
 
+#### walidacja formularzy
+
+- input
+        required
+        pattern="[0-9]{2}-[0-9]{3}"
+        formnovalidate
+
+- form
+        novalidate
+
+- metody Validation API
+
+        element.willValidate // true,false
+        element.validationaMessage - zwraca komunikat
+        element.checkValidity() // true,false
+        element.setCustomValidity()
+
+        element.validity.valid  - właściwość, nic więcej nie wywołuje
+        element.validity.valueMissing
+        element.validity.typeMismatch
+        element.validity.aptternMismatch
+        element.validity.tooLong
+       
+
+
+
+
+
+
+
+
+
+
+
+
 
         
 
