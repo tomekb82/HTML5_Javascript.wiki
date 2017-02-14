@@ -98,7 +98,7 @@ przypisywanie atrybutów
 
         novalidate
 
-- metody Validation API
+- metody Constraint Validation API
 
         element.willValidate // true,false
         element.validationaMessage - zwraca komunikat
