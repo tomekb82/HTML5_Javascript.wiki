@@ -26,6 +26,10 @@
         e.key, e.oldValue, e.newValue, e.url
 
 
+## debug
+
+chrome debug -> zakładka Resources
+
 
 
 
