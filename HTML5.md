@@ -1,7 +1,5 @@
 
-## HTML5
-
-### selektory
+## selektory
 
 - stare metody
 
@@ -15,7 +13,7 @@
         document.querySelector() - zwraca tylko jeden element
         document.querySelectorAll() - pobiera wszystkie elementy
     
-### pobieranie informacji o klasach
+## pobieranie informacji o klasach
 
 - stare metody
 
@@ -29,7 +27,7 @@
         element.classList.contains()
 
 
-### dataset
+## dataset
 
 przypisywanie atrybutów
 
@@ -40,42 +38,6 @@ przypisywanie atrybutów
 
 
        
-### Geolokacja
-
-        navigator.geolocation
-
-        navigator.geolocation.getCurrentPosition()
-
-        navigator.geolocation.watchPosition()
-
-- parametry pozycji:
-
-        coords, timestamp, latitude, longtitude, altitude, accuracy
-
-- paramtery błędów
-
-         code, message, PERMISSION_DENIED,...
-
-- opcje:
-  
-        enableHighAcuuracy: true
-        timeout: 5000
-        maximumAge:0
-        
-     
-
-
-
-
-
-
-
-
-
-
-
-
-
 
         
 
