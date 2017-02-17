@@ -30,3 +30,14 @@ video: konwersja do WebM HD i MP4
 
         .videoWidth
         .videoHeight
+
+
+- zdarzenia
+
+        ended
+        loadstart
+        pause
+        play
+        playing
+        progress
+        volumechange
