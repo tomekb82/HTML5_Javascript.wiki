@@ -1,0 +1,10 @@
+## Konwersja plików
+
+- program MiroVideoConverter
+
+dźwięk: konwersja do mp3,ogg
+video: konwersja do WebM HD i MP4
+
+- darmowa muzyka: https://www.freesoundtrackmusic.com/
+
+- darmowe video: http://www.xstockvideo.com/
