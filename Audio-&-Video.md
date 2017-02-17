@@ -27,3 +27,6 @@ video: konwersja do WebM HD i MP4
         .duration
         .ended
         .muted
+
+        .videoWidth
+        .videoHeight
