@@ -20,3 +20,50 @@
             // odeslij dane z porwotem
             self.postMessage(dane)
         }, false);
+
+
+- zatrzymanie workera
+
+        worker.terminate()
+
+- zatrzymanie workera w jego kodzie
+
+        self.close();
+
+- import skryptów w workerze
+
+        importScripts("worker2.js"); // ścieżka relatywna do worker.js
+
+- obsluga błędów
+
+        worker.addEventListener("error", function(e){
+          e.lineno
+          e.filename
+          e.message
+        }, false);
+
+- do czego worker ma dostęp
+
+        navigator
+        location (tylko read only)
+        XMLHttpRequest
+        setTimeout/setInterval
+        Application Cache
+
+- do czego element NIE MA dostępu
+
+*nie maja dostepu do manipulowania drzewem DOM !!!*
+
+        DOM
+        window
+        document
+        parent
+
+
+- SharedWorker
+
+worker.port.addEventListener ...
+
+worker.port.start(); /wystartowanie
+
+
