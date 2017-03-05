@@ -33,3 +33,14 @@ oraz przesyłanie danych w dwóch kierunkach jednocześnie
 - close
 
 - error
+
+
+## implementacja
+
+- sprawdzenie wsparcia
+
+        if(!window.WebSocket) return;
+
+- tworzenie obiektu 
+
+        var socket = new WebSocket("ws://serwer.pl")
