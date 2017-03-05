@@ -44,3 +44,11 @@ oraz przesyłanie danych w dwóch kierunkach jednocześnie
 - tworzenie obiektu 
 
         var socket = new WebSocket("ws://serwer.pl")
+
+
+## serwer
+
+- można używać dowolnej implementacji serwera w java, php, python lub js
+
+- wykorzystać mozna serwer NodeJs i moduł nodejs-websocket
+
